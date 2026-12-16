@@ -73,7 +73,8 @@
     "https://www.sliate.ac.lk/sliate/vaani-vizha-2023-organized-ati-dehiwala",
     "https://www.sliate.ac.lk/vacancies/applications-are-invited-for-the-post-of-director-ii-acting-at-the-advanced-technological-institute-ratnapura",
     "https://www.sliate.ac.lk/vacancies/recruitment-of-visiting-lecturers-for-the-academic-year-2026-1st-semester-3",
-    "https://www.sliate.ac.lk/vacancies/vacancies-ddg-admin-fin-5"
+    "https://www.sliate.ac.lk/vacancies/vacancies-ddg-admin-fin-5",
+    "https://www.sliate.ac.lk/vacancies/vacancies-director-p-r"
   ],
   "telegram_messages": {
     "https://www.sliate.ac.lk/news/tender-notices/invitation-for-bids-2": {
@@ -166,7 +167,14 @@
       "published_date": "2026-11-19",
       "expiry_date": null,
       "category": "Students"
+    },
+    "https://www.sliate.ac.lk/vacancies/vacancies-director-p-r": {
+      "message_id": 64,
+      "title": "VACANCIES - DIRECTOR (P&R)",
+      "published_date": "2026-12-15",
+      "expiry_date": null,
+      "category": null
     }
   },
-  "updated_at": 1797323413
+  "updated_at": 1797393241
 }
