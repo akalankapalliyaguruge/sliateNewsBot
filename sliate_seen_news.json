@@ -66,6 +66,7 @@
     "https://www.sliate.ac.lk/sliate/notice",
     "https://www.sliate.ac.lk/sliate/notice-2",
     "https://www.sliate.ac.lk/sliate/notice-3",
+    "https://www.sliate.ac.lk/sliate/notice-4",
     "https://www.sliate.ac.lk/sliate/restructuring-of-the-sliate-2",
     "https://www.sliate.ac.lk/sliate/sihina-yathra-csr-project-by-the-department-of-accountancy-at-deaf-and-blind-school-in-tangalle",
     "https://www.sliate.ac.lk/sliate/special-notice",
@@ -174,7 +175,14 @@
       "published_date": "2026-12-15",
       "expiry_date": null,
       "category": null
+    },
+    "https://www.sliate.ac.lk/sliate/notice-4": {
+      "message_id": 65,
+      "title": "Notice",
+      "published_date": null,
+      "expiry_date": null,
+      "category": null
     }
   },
-  "updated_at": 1797817090
+  "updated_at": 1797839623
 }
