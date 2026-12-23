@@ -1,6 +1,6 @@
 {
   "backfill_completed": true,
-  "last_full_scan": 1797913398,
+  "last_full_scan": 1798023284,
   "seen_urls": [
     "https://www.sliate.ac.lk/news/common/class-room-capacity-of-ati-ati-sections-of-sliate-2019",
     "https://www.sliate.ac.lk/news/common/converting-ati-sections-to-ati",
@@ -184,5 +184,5 @@
       "category": null
     }
   },
-  "updated_at": 1797997059
+  "updated_at": 1798023284
 }
