@@ -45,6 +45,7 @@
     "https://www.sliate.ac.lk/news/students/mahapola-application-instruction-form-for-academic-year-2022-2023",
     "https://www.sliate.ac.lk/news/students/mahapola-scholarship-application-academic-year-2025",
     "https://www.sliate.ac.lk/news/students/mahapola-scholarship-application-academic-year-2026",
+    "https://www.sliate.ac.lk/news/students/notice-to-all-students",
     "https://www.sliate.ac.lk/news/students/procedure-for-obtaining-the-nvq-level-6-certificate-from-tvec",
     "https://www.sliate.ac.lk/news/students/re-scrutiny-of-2017-2nd-semester-examination-answer-scripts",
     "https://www.sliate.ac.lk/news/students/sliate-student-handbook-2025-5th-edition",
@@ -182,7 +183,14 @@
       "published_date": null,
       "expiry_date": null,
       "category": null
+    },
+    "https://www.sliate.ac.lk/news/students/notice-to-all-students": {
+      "message_id": 66,
+      "title": "NOTICE TO ALL STUDENTS",
+      "published_date": "2026-12-28",
+      "expiry_date": null,
+      "category": "Students"
     }
   },
-  "updated_at": 1798516392
+  "updated_at": 1798545227
 }
